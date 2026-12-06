@@ -1,42 +1,12 @@
 {
- "contributions": 1492,
- "active_days": 151,
+ "contributions": 1502,
+ "active_days": 153,
  "active_weeks": 44,
  "best_day": 70,
  "repos": 17,
- "uptime": "3 years, 5 months, 3 days",
+ "uptime": "3 years, 5 months, 4 days",
  "since": "Jul 2023",
  "weeks": [
-  [
-   [
-    "2025-11-30",
-    0
-   ],
-   [
-    "2025-12-01",
-    0
-   ],
-   [
-    "2025-12-02",
-    0
-   ],
-   [
-    "2025-12-03",
-    0
-   ],
-   [
-    "2025-12-04",
-    0
-   ],
-   [
-    "2025-12-05",
-    0
-   ],
-   [
-    "2025-12-06",
-    0
-   ]
-  ],
   [
    [
     "2025-12-07",
@@ -1594,7 +1564,13 @@
    ],
    [
     "2026-12-05",
-    0
+    1
+   ]
+  ],
+  [
+   [
+    "2026-12-06",
+    9
    ]
   ]
  ],
@@ -1609,7 +1585,7 @@
   ],
   [
    "Uptime",
-   "3 years, 5 months, 3 days"
+   "3 years, 5 months, 4 days"
   ],
   [
    "Languages",
